@@ -23,3 +23,4 @@ I work across the stack: embedded systems and sensors on one side, web software 
 - Website: [ezekielsiniishaya.github.io](https://ezekielsiniishaya.github.io)
 - Email: ezekielsiniishaya@gmail.com
 - GitHub: [@ezekielsiniishaya](https://github.com/ezekielsiniishaya)
+- LinkedIn: [ezekiel-ishaya](https://www.linkedin.com/in/ezekiel-ishaya-98979a282)
