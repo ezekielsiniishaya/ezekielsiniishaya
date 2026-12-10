@@ -19,5 +19,6 @@ I work across the stack: embedded systems and sensors on one side, web software 
 
 ## Contact
 
+- Website: [ezekielsiniishaya.github.io](https://ezekielsiniishaya.github.io)
 - Email: ezekielsiniishaya@gmail.com
 - GitHub: [@ezekielsiniishaya](https://github.com/ezekielsiniishaya)
