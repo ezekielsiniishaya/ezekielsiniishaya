@@ -1,1 +1,23 @@
-My name is Ezekiel Isaya. I am a student of Mechatronics Engineering at the federal university of technology minna. I love to learn. I am learning and I look forward to becoming very useful in the society.
+# Ezekiel Ishaya Sini
+
+Mechatronics engineering student at the Federal University of Technology, Minna, Nigeria.
+I work across the stack: embedded systems and sensors on one side, web software on the other.
+
+- **Currently building:** a low-cost wearable IMU system for football movement analysis (final-year project), and software for a sports-talent platform.
+- **Interests:** embedded systems, applied ML, full-stack web development.
+- **Tools I use:** TypeScript, React, Next.js, Django, Python, C, pnpm, Git.
+- **Engineering experience:** medical equipment maintenance (dialysis, LINAC, compressors) during SIWES.
+
+## Featured projects
+
+| Project | What it is |
+| --- | --- |
+| [Rentify-Backend](https://github.com/ezekielsiniishaya/Rentify-Backend) + [Rentify-Frontend](https://github.com/ezekielsiniishaya/Rentify-Frontend) | Lodge booking web app |
+| [Letora-PWA-Frontend](https://github.com/ezekielsiniishaya/Letora-PWA-Frontend) | Progressive web app frontend |
+| [Basketball-scoreboard](https://github.com/ezekielsiniishaya/Basketball-scoreboard) | App that keeps score for a basketball game |
+| [3MTT-Calculator-web-app](https://github.com/ezekielsiniishaya/3MTT-Calculator-web-app) | Calculator project from the 3MTT scholarship programme |
+
+## Contact
+
+- Email: ezekielsiniishaya@gmail.com
+- GitHub: [@ezekielsiniishaya](https://github.com/ezekielsiniishaya)
