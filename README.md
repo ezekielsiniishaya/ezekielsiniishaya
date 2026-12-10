@@ -6,8 +6,8 @@ I work across the stack: embedded systems and sensors on one side, web software 
 - **Currently building:** a low-cost wearable IMU system for football movement analysis (final-year project), and software for a sports-talent platform.
 - **Interests:** embedded systems, applied ML, full-stack web development.
 - **Tools I use:** TypeScript, React, Next.js, Django, Python, C, pnpm, Git.
-- **Engineering experience:** medical equipment maintenance (dialysis, LINAC, compressors) during SIWES.
-- **Private work:** Mozza (fintech, 2026 internship) - built the app frontend and backend. [Case study](https://ezekielsiniishaya.github.io/mozza.html)
+- **Engineering experience:** SIWES industrial training at National Hospital Abuja, Biomedical Engineering department (medical equipment maintenance: dialysis, LINAC, oxygen plant, compressors).
+- **Private work:** Mozza (fintech, 2026 internship) - built the app frontend and backend. [Case study](https://ezekielsiniishaya.github.io/mozza.html) · [admin console](https://mozza-admin-dashboard.vercel.app)
 
 ## Featured projects
 
