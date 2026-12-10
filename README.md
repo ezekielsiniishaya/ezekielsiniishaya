@@ -14,8 +14,8 @@ I work across the stack: embedded systems and sensors on one side, web software 
 | Project | What it is |
 | --- | --- |
 | [Rentify-Backend](https://github.com/ezekielsiniishaya/Rentify-Backend) + [Rentify-Frontend](https://github.com/ezekielsiniishaya/Rentify-Frontend) | Lodge booking web app |
-| [Letora-PWA-Frontend](https://github.com/ezekielsiniishaya/Letora-PWA-Frontend) | Progressive web app frontend |
-| [Basketball-scoreboard](https://github.com/ezekielsiniishaya/Basketball-scoreboard) | App that keeps score for a basketball game |
+| [Letora-PWA-Frontend](https://github.com/ezekielsiniishaya/Letora-PWA-Frontend) ([live](https://letora-pwa-frontend.vercel.app)) | Apartment booking PWA for guests and hosts |
+| [Basketball-scoreboard](https://github.com/ezekielsiniishaya/Basketball-scoreboard) ([live](https://ezekielsiniishaya.github.io/Basketball-scoreboard/)) | App that keeps score for a basketball game |
 | [3MTT-Calculator-web-app](https://github.com/ezekielsiniishaya/3MTT-Calculator-web-app) | Calculator project from the 3MTT scholarship programme |
 
 ## Contact
