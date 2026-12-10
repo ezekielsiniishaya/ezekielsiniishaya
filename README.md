@@ -1,4 +1,4 @@
-# Ezekiel Ishaya Sini
+# Ezekiel Sini Ishaya
 
 Mechatronics engineering student at the Federal University of Technology, Minna, Nigeria.
 I work across the stack: embedded systems and sensors on one side, web software on the other.
