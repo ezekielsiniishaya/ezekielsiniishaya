@@ -1,26 +1,27 @@
 # Ezekiel Sini Ishaya
 
-Mechatronics engineering student at the Federal University of Technology, Minna, Nigeria.
-I work across the stack: embedded systems and sensors on one side, web software on the other.
+I build web apps and backends, and I’m looking for a software engineering role. I’m in my final year of Mechatronics Engineering at FUT Minna.
 
-- **Currently building:** a low-cost wearable IMU system for football movement analysis (final-year project), and software for a sports-talent platform.
-- **Interests:** embedded systems, applied ML, full-stack web development.
-- **Tools I use:** TypeScript, React, Next.js, Django, Python, C, pnpm, Git.
-- **Engineering experience:** SIWES industrial training at National Hospital Abuja, Biomedical Engineering department (medical equipment maintenance: dialysis, LINAC, oxygen plant, compressors).
-- **Private work:** Mozza (fintech, 2026) · Freelance Developer - built the app frontend and backend. [Case study](https://ezekielsiniishaya.github.io/mozza.html) · [product site](https://www.mozza.ng)
+## About me
 
-## Featured projects
+I started in mechanical engineering, then moved into electronics and software. At Needlepoint Technologies, I repair and maintain sewing machines for fashion designers. I approach a bug the way I diagnose a machine. I check exactly what’s happening, find the cause, and fix it.
 
-| Project | What it is |
-| --- | --- |
-| [Rentify-Backend](https://github.com/ezekielsiniishaya/Rentify-Backend) + [Rentify-Frontend](https://github.com/ezekielsiniishaya/Rentify-Frontend) ([live](https://ezekielsiniishaya.github.io/Rentify-Frontend/)) | Lodge booking web app |
-| [Letora-PWA-Frontend](https://github.com/ezekielsiniishaya/Letora-PWA-Frontend) ([live](https://letora-pwa-frontend.vercel.app)) | Apartment booking PWA for guests and hosts |
-| [SJ_Hackathon](https://github.com/ezekielsiniishaya/SJ_Hackathon) ([demo](https://ezekielsiniishaya.github.io/SJ_Hackathon/)) | Social platform (auth, posts, comments, profiles) built at the Social Justice Hackathon |
-| [3MTT-Calculator-web-app](https://github.com/ezekielsiniishaya/3MTT-Calculator-web-app) ([live](https://ezekielsiniishaya.github.io/3MTT-Calculator-web-app/)) | Calculator project from the 3MTT scholarship programme |
+## What I’m building
 
-## Contact
+I’m CTO and Co-founder at [Sproute](https://sproute.africa/). I refine the idea, decide what to build first, write documentation, design in Figma, and lead development across web, mobile, and backend. We’re building for sports academies, athletes, and scouts, starting with football in Africa. One of the hardest problems is deciding how to measure football performance in Nigeria and capture data people can trust. [Read the Sproute case study](https://ezekielsiniishaya.github.io/sproute.html).
 
-- Website: [ezekielsiniishaya.github.io](https://ezekielsiniishaya.github.io)
-- Email: ezekielsiniishaya@gmail.com
-- GitHub: [@ezekielsiniishaya](https://github.com/ezekielsiniishaya)
-- LinkedIn: [ezekiel-ishaya](https://www.linkedin.com/in/ezekiel-ishaya-98979a282)
+My final-year project is a football wearable. I’m researching how to interpret sensor readings during fast, unpredictable movements. I hope to develop it into a product.
+
+## Selected work
+
+- **Rentify.** I led development and wrote most of the frontend and backend for the lodge booking app. [Demo](https://ezekielsiniishaya.github.io/Rentify-Frontend/) · [Frontend](https://github.com/ezekielsiniishaya/Rentify-Frontend) · [Backend](https://github.com/ezekielsiniishaya/Rentify-Backend)
+- **Letora.** I built an apartment-booking PWA with guest and host flows and an Android build. [Demo](https://letora-pwa-frontend.vercel.app/) · [Frontend](https://github.com/ezekielsiniishaya/Letora-PWA-Frontend)
+- **Mozza · Freelance Developer.** I built and tested the customer app frontend and backend. [Case study](https://ezekielsiniishaya.github.io/mozza.html)
+- **ConnectSphere.** I handled research, design, frontend, and backend at the Social Justice Hackathon. [Demo](https://ezekielsiniishaya.github.io/SJ_Hackathon/)
+- **STC timer board.** I mapped the display and button of a salvaged board and wrote embedded C firmware for it. [Firmware notes](https://ezekielsiniishaya.github.io/stc.html)
+
+I work with TypeScript, React, Next.js, Node.js, Express, Prisma, and PostgreSQL. I also use embedded C for hardware projects.
+
+My tools include VS Code, Postman, Git, pnpm, and Figma. I use VS Code agents, OpenCode, and Codex for coding assistance.
+
+[Portfolio](https://ezekielsiniishaya.github.io/) · [Résumé](https://ezekielsiniishaya.github.io/resume.html) · [Email](mailto:ezekielsiniishaya@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ezekiel-ishaya-98979a282)
