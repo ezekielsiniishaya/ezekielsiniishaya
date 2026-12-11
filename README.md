@@ -7,7 +7,7 @@ I work across the stack: embedded systems and sensors on one side, web software 
 - **Interests:** embedded systems, applied ML, full-stack web development.
 - **Tools I use:** TypeScript, React, Next.js, Django, Python, C, pnpm, Git.
 - **Engineering experience:** SIWES industrial training at National Hospital Abuja, Biomedical Engineering department (medical equipment maintenance: dialysis, LINAC, oxygen plant, compressors).
-- **Private work:** Mozza (fintech, 2026 internship) - built the app frontend and backend. [Case study](https://ezekielsiniishaya.github.io/mozza.html) · [product site](https://www.mozza.ng) · [admin console](https://mozza-admin-dashboard.vercel.app)
+- **Private work:** Mozza (fintech, 2026 internship) - built the app frontend and backend. [Case study](https://ezekielsiniishaya.github.io/mozza.html) · [product site](https://www.mozza.ng)
 
 ## Featured projects
 
